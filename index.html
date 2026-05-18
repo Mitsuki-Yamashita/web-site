@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="個人のプロフィールサイトです。ぜひご覧になってください。">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="icon" href="img/favicon.ico">
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <title>My Portfolio</title>
+</head>
+<body>
+    <header id="header">
+    <div class="header-container wrapper">
+        <h1 class="logo">
+            <a href="index.html">My Portfolio</a>
+        </h1>
+        <nav>
+            <ul class="navi">
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+    <!-- メインビジュアルは画面いっぱいに広げることが多いため、wrapperクラスから外しています -->
+    <div class="mainvisual">
+        <img src="img/mainvisual.jpg" alt="メインビジュアル">
+    </div>
+
+    <main class="wrapper">
+        <div class="introduction">
+            <p class="catchphrase">こんにちは、私のページへようこそ！</p>
+        </div>
+
+        <section id="profile">
+            <div class="profile-container">
+                <div class="img">
+                    <img src="img/profile.jpg" alt="プロフィール写真">
+                </div>
+                <div class="detail">
+                    <h2 class="section-title">
+                        <span class="en">Profile</span>
+                        <span class="ja">自己紹介</span>
+                    </h2>
+                    <p class="name">名前：山下 晃生 (Yamashita Mitsuki)</p>
+                    <p class="bio">
+                        ２００５年１０月３１日（２０歳）　宮崎市生まれ<br>
+                        血液型：O型<br>
+                        ５人＋１匹の家族で父、母、姉、妹、愛犬がいます。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2 class="section-title">
+                <span class="en">About</span>
+                <span class="ja">私について</span>
+            </h2>
+            <ul class="about-list">
+                <li>
+                    <h3>好きなこと・趣味</h3>
+                    <div class="li-img"><img src="img/car.png" alt=""></div>
+                    <p>友人とドライブすることが好きです。先日、小林市の霞神社に行ってきました。<br>
+                    また、筋トレをすることにハマっています。
+                    </p>
+                </li>
+                <li>
+                    <h3>将来の夢・目標</h3>
+                    <div class="li-img"><img src="img/money.png" alt=""></div>
+                    <p>大金を荒稼ぎして、たくさん旅行に行くことです（笑）。</p>
+                </li>
+                <li>
+                    <h3>頑張りたいこと</h3>
+                    <div class="li-img"><img src="img/book.png" alt=""></div>
+                    <p>安全確保支援士の試験に合格することです。</p>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <p class="copyright">© My Portfolio.</p>
+    </footer>
+</body>
+</html>

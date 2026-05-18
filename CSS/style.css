@@ -1,0 +1,313 @@
+@charset "UTF-8";
+
+html{
+    font-size: 100%;
+}
+
+body{
+    color: #707070;
+    font-family: sans-serif;
+
+}
+img{
+    max-width: 100%;
+    vertical-align: bottom;
+}
+
+li{
+    list-style: none;
+}
+
+a{
+    color: #707070;
+    text-decoration: none;
+}
+
+a:hover{
+    opacity: 0.7;
+}
+
+.wrapper{
+    max-width: 1000px;
+    padding: 0 20px;
+    margin: 0 auto;
+}
+
+/*-------------------------
+ヘッダー（背景は横幅いっぱい、中身は中央寄せ）
+-------------------------*/
+#header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 20px;     
+    padding-bottom: 20px;
+    width: 100%; 
+}
+
+#header .logo{
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 0.05em;
+}
+
+#header .logo a{
+    display: block;
+    color: #333;
+}
+
+#header .navi{
+    display: flex;
+    align-items: center;
+}
+
+#header .navi li{
+    font-size: 14px;
+    margin-left: 40px;
+}
+/*-------------------------
+メインビジュアル（ページの一番上から表示）
+-------------------------*/
+.mainvisual{
+    margin-bottom: 80px;
+    width: 100%;
+}
+
+.mainvisual img {
+    width: 100%;
+    height: 80vh;
+    object-fit: cover;
+    display: block;
+}
+
+/*-------------------------
+イントロダクション
+-------------------------*/
+.introduction{
+    margin-bottom: 80px;
+    text-align: center;
+    padding-top: 40px; 
+}
+
+.introduction .catchphrase{
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.introduction .text{
+    font-size: 14px;
+}
+
+/*-------------------------
+共通セクションタイトル
+-------------------------*/
+.section-title{
+    font-weight: normal;
+    margin-bottom: 40px;
+    scroll-margin-top: 100px; 
+}
+
+.section-title .en{
+    display: block;
+    font-size: 40px;
+}
+
+.section-title .ja{
+    display: block;
+    font-size: 14px;
+}
+
+/*-------------------------
+Profile セクション
+-------------------------*/
+#profile{
+    display: flex;
+    align-items: center;
+    margin-bottom: 120px;
+}
+
+.profile-container {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+#profile .img{
+    width: 50%;
+}
+
+#profile .detail{
+    width: 50%;
+    padding-left: 80px;
+}
+
+#profile .detail .name {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#profile .detail p{
+    font-size: 14px;
+    line-height: 2;
+}
+
+/*-------------------------
+About セクション
+-------------------------*/
+#about {
+    margin-bottom: 120px;
+}
+
+.about-list {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.about-list li {
+    width: 32%;
+    margin-right: 2%;
+    background-color: #fff;
+    padding: 30px 25px; 
+    border: 1px solid #e0e0e0;
+    box-sizing: border-box;
+  
+}
+
+.about-list li:nth-child(3n) {
+    margin-right: 0;
+}
+
+.about-list li h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+    color: #333;
+    font-weight: bold;
+}
+
+.about-list .li-img {
+    width: 100%;
+    height: 160px; 
+    margin-bottom: 15px;
+    overflow: hidden;
+    border-radius: 4px; 
+}
+
+.about-list .li-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+.about-list li p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #707070;
+}
+
+/*-------------------------
+フッター
+-------------------------*/
+#footer{
+    font-size: 12px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    text-align: center;
+    background-color: #f5f5f5;
+}
+
+/*-------------------------
+スマートフォン表示 (max-width: 767px)
+-------------------------*/
+@media screen and (max-width: 767px){
+   .header-container {
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
+
+    #header .logo{
+        font-size: 18px;
+    }
+
+    .mainvisual{
+        margin-bottom: 50px;
+    }
+    
+    .mainvisual img {
+        height: 50vh; 
+    }
+
+    .introduction{
+        margin-bottom: 50px;
+        padding-top: 20px;
+    }
+
+    .introduction .catchphrase{
+        font-size: 16px;
+    }
+
+    .introduction .text{
+        text-align: left;
+    }
+
+    .section-title{
+        margin-bottom: 25px;
+        scroll-margin-top: 80px;
+    }
+
+    .section-title .en{
+        font-size: 32px;
+    }
+
+    .profile-container {
+        flex-direction: column-reverse;
+    }
+
+    #profile{
+        margin-bottom: 60px;
+    }
+
+    #profile .img{
+        width: 100%;
+    }
+
+    #profile .detail{
+        width: 100%;
+        padding-left: 0;
+        margin-bottom: 20px;
+    }
+
+    @media screen and (max-width: 767px) {
+
+    #about {
+        margin-bottom: 60px;
+    }
+
+    .about-list {
+        flex-direction: column;
+    }
+
+    .about-list li {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 25px; 
+    }
+
+    .about-list li:last-child {
+        margin-bottom: 0; 
+    }
+
+    .about-list .li-img {
+        height: 150px;
+    }
+}
+}
